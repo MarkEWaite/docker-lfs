@@ -73,7 +73,7 @@ jackson3-api:3.3.0-106.v7fce5d2b_e547
 jakarta-activation-api:2.1.4-1
 jakarta-mail-api:2.1.5-1
 jakarta-xml-bind-api:4.0.9-19.v2b_a_5b_44d9a_1c
-javadoc:354.vee1a_660b_4990
+javadoc:412.vfb_3b_0b_829063
 javax-activation-api:1.2.0-8
 jaxb:2.3.9-143.v5979df3304e6
 jersey3-api:3.1.11-4.v77818819c2e1
