@@ -1,7 +1,7 @@
 PrioritySorter:936.937.v5581d0b_2ccb_a_
 adoptopenjdk:167.vf71ff2140e23
 analysis-model-api:14.21.0-1046.vb_feb_1256ee9f
-ant:520.vd082ecfb_16a_9
+ant:536.vd42b_474b_74b_f
 antisamy-markup-formatter:173.v680e3a_b_69ff3
 apache-httpcomponents-client-4-api:4.5.14-269.vfa_2321039a_83
 apache-httpcomponents-client-5-api:5.6.5-209.vd1010d57ee17
@@ -33,7 +33,7 @@ credentials:1521.v1e4763284417
 dark-theme:652.vea_da_dfea_e769
 data-tables-api:2.3.8-1647.vb_492e141cc87
 description-setter:264.v1957f215dcd5
-display-url-api:2.217.va_6b_de84cc74b_
+display-url-api:2.226.vff1391f4a_9c4
 docker-commons:477.v289085a_b_6896
 docker-java-api:3.7.1-136.v5d70f77a_c3d6
 docker-plugin:1337.v3ca_fd1b_b_25ef
@@ -52,7 +52,7 @@ git-forensics:4.2557.v2c7f200dfc72
 git-parameter:462.463.v496a_59f698e5
 git-version-monitor:80.v6b_812b_a_8a_4d4
 git:5.11.0
-gitea:286.v0740a_413c1eb_
+gitea:291.vcf54f1934a_84
 github-api:1.330-492.v3941a_032db_2a_
 github-branch-source:1988.v87ea_66346560
 github-scm-filter-aged-refs:59.vc6b_39c26988c
@@ -73,7 +73,7 @@ jackson3-api:3.3.0-106.v7fce5d2b_e547
 jakarta-activation-api:2.1.4-1
 jakarta-mail-api:2.1.5-1
 jakarta-xml-bind-api:4.0.9-19.v2b_a_5b_44d9a_1c
-javadoc:354.vee1a_660b_4990
+javadoc:412.vfb_3b_0b_829063
 javax-activation-api:1.2.0-8
 jaxb:2.3.9-143.v5979df3304e6
 jersey3-api:3.1.11-4.v77818819c2e1
@@ -87,8 +87,8 @@ json-path-api:3.0.0-236.v4298487c9d01
 jsoup:1.24.1-112.va_e71e68b_60f9
 jspecify-api:1.0.0-1.ve7231e6d0d15
 junit-attachments:396.v4292733a_84a_8
-junit-realtime-test-reporter:195.v25b_5f237c6b_4
-junit:1458.1460.vd53b_087eeb_2c
+junit-realtime-test-reporter:216.v5fcb_83271181
+junit:1466.v0643b_53583d2
 label-verifier:116.vb_845759df630
 mailer:534.v1b_36f5864073
 markdown-formatter:357.v400640142b_28
@@ -150,7 +150,7 @@ trilead-api:2.284.v1974ea_324382
 variant:70.va_d9f17f859e0
 versioncolumn:425.v523d71e209ff
 view-job-filters:408.vb_ca_5e798e5b_5
-warnings-ng:13.10451.v799b_ed31b_14e
+warnings-ng:13.10461.v563d8a_cf6a_f8
 woodstox-core-api:7.3.0-16.v017f30ed004c
 workflow-aggregator:608.v67378e9d3db_1
 workflow-api:1429.v7a_1b_efb_a_f7c5
