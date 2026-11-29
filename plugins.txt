@@ -87,7 +87,7 @@ json-path-api:3.0.0-236.v4298487c9d01
 jsoup:1.24.1-112.va_e71e68b_60f9
 jspecify-api:1.0.0-1.ve7231e6d0d15
 junit-attachments:396.v4292733a_84a_8
-junit-realtime-test-reporter:195.v25b_5f237c6b_4
+junit-realtime-test-reporter:216.v5fcb_83271181
 junit:1458.1460.vd53b_087eeb_2c
 label-verifier:116.vb_845759df630
 mailer:534.v1b_36f5864073
