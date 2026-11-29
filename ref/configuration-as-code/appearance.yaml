@@ -12,6 +12,8 @@ appearance:
     theme: PRISM
   themeManager:
     disableUserThemes: false
-    theme: "noOp"
+    theme:
+      dark: "noOp"
+      light: "noOp"
   warnings:
     enableColumnByDefault: false
