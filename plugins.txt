@@ -91,7 +91,7 @@ junit-realtime-test-reporter:216.v5fcb_83271181
 junit:1458.1460.vd53b_087eeb_2c
 label-verifier:116.vb_845759df630
 mailer:534.v1b_36f5864073
-markdown-formatter:357.v400640142b_28
+markdown-formatter:358.v10fde711e8a_0
 matrix-project:954.v656d2cf610c4
 maven-plugin:3.28
 metrics:4.2.37-494.v06f9a_939d33a_
