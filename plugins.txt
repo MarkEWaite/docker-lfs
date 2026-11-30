@@ -4,7 +4,7 @@ analysis-model-api:14.21.0-1046.vb_feb_1256ee9f
 ant:536.vd42b_474b_74b_f
 antisamy-markup-formatter:173.v680e3a_b_69ff3
 apache-httpcomponents-client-4-api:4.5.14-269.vfa_2321039a_83
-apache-httpcomponents-client-5-api:5.6.5-209.vd1010d57ee17
+apache-httpcomponents-client-5-api:5.6.5-210.vb_95c2c3fa_6c7
 asm-api:9.11.1-226.vff833a_e4c58e
 authentication-tokens:1.144.v5ff4a_5ec5c33
 badge:3.615.vb_ed967ca_b_e93
@@ -20,7 +20,7 @@ cloud-stats:423.v63f017a_f582c
 cloudbees-bitbucket-branch-source:937.4.0
 cloudbees-folder:6.1107.v31f8955765c8
 commons-collections4-api:4.5.0-8.va_d5448ef9011
-commons-compress-api:1.28.0-99.v1d5fc7f025cd
+commons-compress-api:1.28.0-100.v784338f94806
 commons-lang3-api:3.21.0-122.v6a_ea_4fd34049
 commons-text-api:1.15.0-218.va_61573470393
 conditional-buildstep:1.5.0
@@ -30,7 +30,7 @@ coverage-badges-extension:234.v43c3ef3878b_c
 coverage:4.3640.v57241c4d1a_6a_
 credentials-binding:728.v902a_273b_8947
 credentials:1521.v1e4763284417
-dark-theme:716.v54cf0b_ccc544
+dark-theme:718.ve3a_e9f46de71
 data-tables-api:2.3.8-1647.vb_492e141cc87
 description-setter:264.v1957f215dcd5
 display-url-api:2.226.vff1391f4a_9c4
@@ -91,7 +91,7 @@ junit-realtime-test-reporter:216.v5fcb_83271181
 junit:1466.v0643b_53583d2
 label-verifier:116.vb_845759df630
 mailer:534.v1b_36f5864073
-markdown-formatter:357.v400640142b_28
+markdown-formatter:358.v10fde711e8a_0
 matrix-project:954.v656d2cf610c4
 maven-plugin:3.28
 metrics:4.2.37-494.v06f9a_939d33a_
@@ -99,7 +99,7 @@ mina-sshd-api-common:2.20.1-199.v8ce76b_c93542
 mina-sshd-api-core:2.20.1-199.v8ce76b_c93542
 monitoring:2.9.1
 naginator:1.562.ve5f2cfb_04d45
-nimbus-jose-jwt-api:10.10-12.vd4e6d651b_7f7
+nimbus-jose-jwt-api:10.11-15.v24b_c5b_fddeb_d
 nodelabelparameter:851.vd94e5048d321
 okhttp-api:5.5.0-242.v1482d48d3ea_3
 oss-symbols-api:477.v7197b_eb_3d8b_8
