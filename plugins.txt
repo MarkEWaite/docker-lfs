@@ -10,7 +10,7 @@ authentication-tokens:1.144.v5ff4a_5ec5c33
 badge:3.615.vb_ed967ca_b_e93
 basic-branch-build-strategies:317.v85b_331d6cc42
 bootstrap5-api:5.3.9-1156.va_4c7fef67c56
-bouncycastle-api:2.30.1.86.2-310.v4655f6742752
+bouncycastle-api:2.30.1.87-312.v7904f076cdfd
 branch-api:2.1303.v9f3b_95dc329d
 build-name-setter:2.5.1
 build-timeout:1.41
@@ -25,7 +25,7 @@ commons-lang3-api:3.21.0-122.v6a_ea_4fd34049
 commons-text-api:1.15.0-218.va_61573470393
 conditional-buildstep:1.5.0
 config-file-provider:1015.v4567853b_8df9
-configuration-as-code:2151.va_012b_08f3cc4
+configuration-as-code:2153.v419360f1db_66
 coverage-badges-extension:234.v43c3ef3878b_c
 coverage:4.3648.v5e77ec1a_a_664
 credentials-binding:728.v902a_273b_8947
@@ -150,7 +150,7 @@ trilead-api:2.284.v1974ea_324382
 variant:70.va_d9f17f859e0
 versioncolumn:425.v523d71e209ff
 view-job-filters:408.vb_ca_5e798e5b_5
-warnings-ng:13.10461.v563d8a_cf6a_f8
+warnings-ng:13.10483.vd1a_1875632a_7
 woodstox-core-api:7.3.0-16.v017f30ed004c
 workflow-aggregator:608.v67378e9d3db_1
 workflow-api:1429.v7a_1b_efb_a_f7c5
