@@ -10,7 +10,7 @@ authentication-tokens:1.144.v5ff4a_5ec5c33
 badge:3.615.vb_ed967ca_b_e93
 basic-branch-build-strategies:317.v85b_331d6cc42
 bootstrap5-api:5.3.9-1156.va_4c7fef67c56
-bouncycastle-api:2.30.1.86.2-310.v4655f6742752
+bouncycastle-api:2.30.1.87-312.v7904f076cdfd
 branch-api:2.1303.v9f3b_95dc329d
 build-name-setter:2.5.1
 build-timeout:1.41
