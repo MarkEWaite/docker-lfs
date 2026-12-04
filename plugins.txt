@@ -50,7 +50,7 @@ forensics-api:4.1977.v0f55b_7ee93a_4
 git-client:6.7.1
 git-forensics:4.2557.v2c7f200dfc72
 git-parameter:462.463.v496a_59f698e5
-git-version-monitor:80.v6b_812b_a_8a_4d4
+git-version-monitor:85.va_a_f701790664
 git:5.11.0
 gitea:291.vcf54f1934a_84
 github-api:1.330-492.v3941a_032db_2a_
