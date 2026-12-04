@@ -64,7 +64,7 @@ gson-api:2.15.0-212.v085f60a_8093b_
 handy-uri-templates-2-api:2.1.8-38.vcea_5d521d5f3
 http_request:1.659.v1b_9d9e942a_e6
 ignore-committer-strategy:63.v7e87d06b_a_30c
-implied-labels:474.v9cc136153955
+implied-labels:incrementals;org.jenkins-ci.plugins;479.v49d1510a_a_3d7
 instance-identity:203.v15e81a_1b_7a_38
 ionicons-api:94.vcc3065403257
 jackson-annotations2-api:2.23-28.v3db_d0f5f2387
@@ -105,7 +105,7 @@ okhttp-api:5.5.0-242.v1482d48d3ea_3
 oss-symbols-api:477.v7197b_eb_3d8b_8
 parallel-test-executor:611.va_92b_d1852e52
 parameterized-trigger:893.va_383a_9b_a_4c11
-pipeline-build-step:605.v00486e8f4b_3e
+pipeline-build-step:609.v509153b_3e9ed
 pipeline-github-lib:65.v203688e7727e
 pipeline-github:2.8-191.cb_1a_07f10b_a_f
 pipeline-graph-view:1152.ve452d3d08f98
