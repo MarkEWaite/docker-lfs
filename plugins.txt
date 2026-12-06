@@ -30,7 +30,7 @@ coverage-badges-extension:249.v7c7cb_043fd75
 coverage:4.3656.v4dcd9f3b_9d61
 credentials-binding:728.v902a_273b_8947
 credentials:1522.v3c31b_8ea_06fe
-dark-theme:719.v705d3d907c71
+dark-theme:720.vb_5f22549e48a_
 data-tables-api:2.3.8-1647.vb_492e141cc87
 description-setter:264.v1957f215dcd5
 display-url-api:2.226.vff1391f4a_9c4
