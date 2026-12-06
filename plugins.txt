@@ -52,7 +52,7 @@ git-forensics:4.2557.v2c7f200dfc72
 git-parameter:462.463.v496a_59f698e5
 git-version-monitor:85.va_a_f701790664
 git:5.11.0
-gitea:291.vcf54f1934a_84
+gitea:293.vf54f803cf161
 github-api:1.330-492.v3941a_032db_2a_
 github-branch-source:1988.v87ea_66346560
 github-scm-filter-aged-refs:59.vc6b_39c26988c
