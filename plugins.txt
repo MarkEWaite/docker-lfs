@@ -29,8 +29,8 @@ configuration-as-code:2153.v419360f1db_66
 coverage-badges-extension:249.v7c7cb_043fd75
 coverage:4.3656.v4dcd9f3b_9d61
 credentials-binding:728.v902a_273b_8947
-credentials:1521.v1e4763284417
-dark-theme:719.v705d3d907c71
+credentials:1522.v3c31b_8ea_06fe
+dark-theme:720.vb_5f22549e48a_
 data-tables-api:2.3.8-1647.vb_492e141cc87
 description-setter:264.v1957f215dcd5
 display-url-api:2.226.vff1391f4a_9c4
@@ -52,7 +52,7 @@ git-forensics:4.2557.v2c7f200dfc72
 git-parameter:462.463.v496a_59f698e5
 git-version-monitor:85.va_a_f701790664
 git:5.11.0
-gitea:291.vcf54f1934a_84
+gitea:293.vf54f803cf161
 github-api:1.330-492.v3941a_032db_2a_
 github-branch-source:1988.v87ea_66346560
 github-scm-filter-aged-refs:59.vc6b_39c26988c
@@ -78,7 +78,7 @@ javax-activation-api:1.2.0-8
 jaxb:2.3.9-143.v5979df3304e6
 jersey3-api:3.1.11-4.v77818819c2e1
 jjwt-api:0.13.0-141.vd58b_a_9592b_6c
-job-dsl:3752.vb_199526b_20c3
+job-dsl:3759.v91c1108cc4dd
 joda-time-api:2.15.1-211.ve499f52b_da_33
 jquery3-api:3.8.0-763.vde263c2767db_
 jsch:0.2.16-95.v3eecb_55fa_b_78
@@ -98,7 +98,7 @@ metrics:4.2.37-494.v06f9a_939d33a_
 mina-sshd-api-common:2.20.1-199.v8ce76b_c93542
 mina-sshd-api-core:2.20.1-199.v8ce76b_c93542
 monitoring:2.9.1
-naginator:1.562.ve5f2cfb_04d45
+naginator:1.568.v06f71cc12a_fd
 nimbus-jose-jwt-api:10.11-15.v24b_c5b_fddeb_d
 nodelabelparameter:851.vd94e5048d321
 okhttp-api:5.5.0-242.v1482d48d3ea_3
