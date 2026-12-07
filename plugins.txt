@@ -38,7 +38,7 @@ display-url-api:2.226.vff1391f4a_9c4
 docker-commons:477.v289085a_b_6896
 docker-java-api:3.7.1-136.v5d70f77a_c3d6
 docker-plugin:1337.v3ca_fd1b_b_25ef
-durable-task:686.v80ff80875b_82
+durable-task:691.v5cfa_3c3da_a_03
 echarts-api:6.1.0-1321.v86c4c5114494
 eddsa-api:0.3.0.1-29.v67e9a_1c969b_b_
 elastic-axis:615.vb_f7c20ec040e
