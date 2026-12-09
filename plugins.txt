@@ -32,7 +32,7 @@ coverage:4.3658.v99c44c55d30c
 credentials-binding:728.v902a_273b_8947
 credentials:1522.v3c31b_8ea_06fe
 dark-theme:720.vb_5f22549e48a_
-data-tables-api:2.3.8-1647.vb_492e141cc87
+data-tables-api:2.3.8-1673.vf661a_d2c895c
 description-setter:264.v1957f215dcd5
 display-url-api:2.226.vff1391f4a_9c4
 docker-commons:477.v289085a_b_6896
