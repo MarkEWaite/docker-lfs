@@ -89,7 +89,7 @@ jsoup:1.24.1-112.va_e71e68b_60f9
 jspecify-api:1.0.0-1.ve7231e6d0d15
 junit-attachments:396.v4292733a_84a_8
 junit-realtime-test-reporter:216.v5fcb_83271181
-junit:1468.v4c2819b_c82de
+junit:1469.v02de3db_35324
 label-verifier:116.vb_845759df630
 mailer:534.v1b_36f5864073
 markdown-formatter:358.v10fde711e8a_0
