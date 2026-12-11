@@ -1,6 +1,6 @@
-PrioritySorter:936.937.v5581d0b_2ccb_a_
+PrioritySorter:965.ve5ee01b_a_a_2b_7
 adoptopenjdk:167.vf71ff2140e23
-analysis-model-api:14.21.0-1046.vb_feb_1256ee9f
+analysis-model-api:14.22.0-1066.vb_4c7092d0579
 ant:536.vd42b_474b_74b_f
 antisamy-markup-formatter:173.v680e3a_b_69ff3
 apache-httpcomponents-client-4-api:4.5.14-269.vfa_2321039a_83
@@ -27,8 +27,8 @@ conditional-buildstep:1.5.0
 config-file-provider:1016.v45ec4d9795b_c
 configuration-as-code:2158.v19094c26f825
 coverage-badges-extension:249.v7c7cb_043fd75
-coverage-model-api:0.86.0-13.v16ea_05ef2429
-coverage:4.3658.v99c44c55d30c
+coverage-model-api:0.88.0-17.v8a_fa_c27e804c
+coverage:4.3660.v0cdb_924a_e6ea_
 credentials-binding:728.v902a_273b_8947
 credentials:1522.v3c31b_8ea_06fe
 dark-theme:720.vb_5f22549e48a_
@@ -48,7 +48,7 @@ envinject-api:1.241.vdd714803b_403
 envinject:2.941.v351a_20c0a_3ca_
 font-awesome-api:7.3.1-1013.v0835a_879ec6d
 forensics-api:4.1977.v0f55b_7ee93a_4
-git-client:6.7.2
+git-client:6.7.3
 git-forensics:4.2557.v2c7f200dfc72
 git-parameter:462.463.v496a_59f698e5
 git-version-monitor:85.va_a_f701790664
@@ -82,7 +82,7 @@ jjwt-api:0.13.0-141.vd58b_a_9592b_6c
 job-dsl:3759.v91c1108cc4dd
 joda-time-api:2.15.1-211.ve499f52b_da_33
 jquery3-api:3.8.0-763.vde263c2767db_
-jsch:0.2.16-95.v3eecb_55fa_b_78
+jsch:2.28.3-111.v10294d67b_f72
 json-api:20260814-226.v20f9685d642c
 json-path-api:3.0.0-236.v4298487c9d01
 jsoup:1.24.1-112.va_e71e68b_60f9
