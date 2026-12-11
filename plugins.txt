@@ -1,6 +1,6 @@
 PrioritySorter:965.ve5ee01b_a_a_2b_7
 adoptopenjdk:167.vf71ff2140e23
-analysis-model-api:14.21.0-1046.vb_feb_1256ee9f
+analysis-model-api:14.22.0-1066.vb_4c7092d0579
 ant:536.vd42b_474b_74b_f
 antisamy-markup-formatter:173.v680e3a_b_69ff3
 apache-httpcomponents-client-4-api:4.5.14-269.vfa_2321039a_83
