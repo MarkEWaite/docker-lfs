@@ -67,7 +67,7 @@ http_request:1.659.v1b_9d9e942a_e6
 ignore-committer-strategy:63.v7e87d06b_a_30c
 implied-labels:478.va_e7c2b_611d31
 instance-identity:203.v15e81a_1b_7a_38
-ionicons-api:94.vcc3065403257
+ionicons-api:113.ve4e1b_0b_09616
 jackson-annotations2-api:2.23-28.v3db_d0f5f2387
 jackson2-api:2.22.4-449.v4ee9f4ec4123
 jackson3-api:3.3.0-106.v7fce5d2b_e547
