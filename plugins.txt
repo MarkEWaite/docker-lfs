@@ -83,7 +83,7 @@ job-dsl:3759.v91c1108cc4dd
 joda-time-api:2.15.2-217.veb_c26565f52f
 jquery3-api:3.8.0-763.vde263c2767db_
 jsch:2.28.3-111.v10294d67b_f72
-json-api:20260814-226.v20f9685d642c
+json-api:20261213-235.v45ea_a_9ef118b_
 json-path-api:3.0.0-236.v4298487c9d01
 jsoup:1.24.1-112.va_e71e68b_60f9
 jspecify-api:1.0.0-1.ve7231e6d0d15
