@@ -70,7 +70,7 @@ instance-identity:203.v15e81a_1b_7a_38
 ionicons-api:113.ve4e1b_0b_09616
 jackson-annotations2-api:2.23-28.v3db_d0f5f2387
 jackson2-api:2.22.4-449.v4ee9f4ec4123
-jackson3-api:3.3.0-106.v7fce5d2b_e547
+jackson3-api:3.3.1-111.v6000059532de
 jakarta-activation-api:2.1.4-1
 jakarta-mail-api:2.1.5-1
 jakarta-xml-bind-api:4.0.9-19.v2b_a_5b_44d9a_1c
@@ -80,10 +80,10 @@ jaxb:2.3.9-143.v5979df3304e6
 jersey3-api:3.1.11-4.v77818819c2e1
 jjwt-api:0.13.0-141.vd58b_a_9592b_6c
 job-dsl:3759.v91c1108cc4dd
-joda-time-api:2.15.1-211.ve499f52b_da_33
+joda-time-api:2.15.2-217.veb_c26565f52f
 jquery3-api:3.8.0-763.vde263c2767db_
 jsch:2.28.3-111.v10294d67b_f72
-json-api:20260814-226.v20f9685d642c
+json-api:20261213-235.v45ea_a_9ef118b_
 json-path-api:3.0.0-236.v4298487c9d01
 jsoup:1.24.1-112.va_e71e68b_60f9
 jspecify-api:1.0.0-1.ve7231e6d0d15
@@ -100,7 +100,7 @@ mina-sshd-api-common:2.20.1-199.v8ce76b_c93542
 mina-sshd-api-core:2.20.1-199.v8ce76b_c93542
 monitoring:2.9.1
 naginator:1.568.v06f71cc12a_fd
-nimbus-jose-jwt-api:10.11-15.v24b_c5b_fddeb_d
+nimbus-jose-jwt-api:10.11.1-19.v408a_c5066329
 nodelabelparameter:851.vd94e5048d321
 okhttp-api:5.5.0-242.v1482d48d3ea_3
 oss-symbols-api:477.v7197b_eb_3d8b_8
@@ -151,12 +151,12 @@ trilead-api:2.284.v1974ea_324382
 variant:70.va_d9f17f859e0
 versioncolumn:425.v523d71e209ff
 view-job-filters:408.vb_ca_5e798e5b_5
-warnings-ng:13.10509.v9c4b_7cb_7cf88
+warnings-ng:13.10513.v07e1b_1608694
 woodstox-core-api:7.3.0-16.v017f30ed004c
 workflow-aggregator:608.v67378e9d3db_1
 workflow-api:1429.v7a_1b_efb_a_f7c5
 workflow-basic-steps:1129.v60e3c7e6654d
-workflow-cps:4403.4405.va_b_cdb_b_d0b_89f
+workflow-cps:4407.v05c0cb_8fb_827
 workflow-durable-task-step:1479.v56e587f413a_7
 workflow-job:1624.ve973eb_34e031
 workflow-multibranch:842.v3a_b_59b_57b_e6e
