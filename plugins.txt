@@ -80,7 +80,7 @@ jaxb:2.3.9-143.v5979df3304e6
 jersey3-api:3.1.11-4.v77818819c2e1
 jjwt-api:0.13.0-141.vd58b_a_9592b_6c
 job-dsl:3759.v91c1108cc4dd
-joda-time-api:2.15.1-211.ve499f52b_da_33
+joda-time-api:2.15.2-217.veb_c26565f52f
 jquery3-api:3.8.0-763.vde263c2767db_
 jsch:2.28.3-111.v10294d67b_f72
 json-api:20260814-226.v20f9685d642c
