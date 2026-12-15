@@ -12,7 +12,7 @@ variable "default_java_release" {
 }
 
 variable "JENKINS_VERSION" {
-  default = "2.594"
+  default = "2.595"
 }
 
 variable "IMAGE_REVISION" {
@@ -64,7 +64,7 @@ variable "DEBIAN_VERSION" {
 }
 
 variable "RHEL_TAG" {
-  default = "9.9-1796766406"
+  default = "9.9-1797314815"
 }
 
 variable "RHEL_RELEASE_LINE" {
