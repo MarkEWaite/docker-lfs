@@ -7,7 +7,7 @@ apache-httpcomponents-client-4-api:4.5.14-269.vfa_2321039a_83
 apache-httpcomponents-client-5-api:5.6.5-212.v736928cef226
 asm-api:9.11.1-226.vff833a_e4c58e
 authentication-tokens:1.144.v5ff4a_5ec5c33
-badge:3.621.vfc40d38538e9
+badge:3.624.vd331f3df8f97
 basic-branch-build-strategies:317.v85b_331d6cc42
 bootstrap5-api:5.3.9-1156.va_4c7fef67c56
 bouncycastle-api:2.30.1.87-312.v7904f076cdfd
@@ -124,7 +124,7 @@ pipeline-utility-steps:3.810.va_7672d206740
 plain-credentials:199.v9f8e1f741799
 platformlabeler:3528.v40cf7b_2079a_1
 plot:698.v42408994b_b_b_a_
-plugin-util-api:7.1403.vd380b_c42e90c
+plugin-util-api:7.1450.v332b_9d8a_c2df
 pollscm:1.9
 preSCMbuildstep:115.vf9808414429d
 prism-api:1.30.0-830.v51e96b_cd8df4
