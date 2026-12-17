@@ -37,7 +37,7 @@ description-setter:264.v1957f215dcd5
 display-url-api:2.226.vff1391f4a_9c4
 docker-commons:477.v289085a_b_6896
 docker-java-api:3.7.1-136.v5d70f77a_c3d6
-docker-plugin:1345.v406a_418193c4
+docker-plugin:1346.v641c1c0c8f31
 durable-task:693.v48cb_3a_dd448a_
 echarts-api:6.1.0-1392.v4a_7d145e6d11
 eddsa-api:0.3.0.1-29.v67e9a_1c969b_b_
