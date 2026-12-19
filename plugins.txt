@@ -4,7 +4,7 @@ analysis-model-api:14.22.0-1066.vb_4c7092d0579
 ant:536.vd42b_474b_74b_f
 antisamy-markup-formatter:173.v680e3a_b_69ff3
 apache-httpcomponents-client-4-api:4.5.14-269.vfa_2321039a_83
-apache-httpcomponents-client-5-api:5.6.5-212.v736928cef226
+apache-httpcomponents-client-5-api:5.7-214.v2c6ecd1b_09e1
 asm-api:9.11.1-226.vff833a_e4c58e
 authentication-tokens:1.144.v5ff4a_5ec5c33
 badge:3.625.va_619c2435896
@@ -30,7 +30,7 @@ coverage-badges-extension:249.v7c7cb_043fd75
 coverage-model-api:0.88.0-17.v8a_fa_c27e804c
 coverage:4.3664.v9284a_2f2f93a_
 credentials-binding:728.v902a_273b_8947
-credentials:1525.va_cb_e1fa_4cc2a_
+credentials:1526.v40935b_b_7199d
 dark-theme:720.vb_5f22549e48a_
 data-tables-api:2.3.8-1673.vf661a_d2c895c
 description-setter:264.v1957f215dcd5
@@ -63,7 +63,7 @@ gitlab-branch-source:751.v1c8069c57e13
 groovy-postbuild:335.vf10eb_c1b_5e14
 gson-api:2.15.0-212.v085f60a_8093b_
 handy-uri-templates-2-api:2.1.8-38.vcea_5d521d5f3
-http_request:1.667.v6b_3a_98606c9c
+http_request:1.704.v93d1488670d3
 ignore-committer-strategy:63.v7e87d06b_a_30c
 implied-labels:478.va_e7c2b_611d31
 instance-identity:203.v15e81a_1b_7a_38
@@ -156,7 +156,7 @@ woodstox-core-api:7.3.0-16.v017f30ed004c
 workflow-aggregator:608.v67378e9d3db_1
 workflow-api:1429.v7a_1b_efb_a_f7c5
 workflow-basic-steps:1135.va_71e373564a_3
-workflow-cps:4407.v05c0cb_8fb_827
+workflow-cps:4408.vea_33348fc2a_f
 workflow-durable-task-step:1479.v56e587f413a_7
 workflow-job:1624.ve973eb_34e031
 workflow-multibranch:842.v3a_b_59b_57b_e6e
