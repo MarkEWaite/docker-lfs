@@ -63,7 +63,7 @@ gitlab-branch-source:751.v1c8069c57e13
 groovy-postbuild:335.vf10eb_c1b_5e14
 gson-api:2.15.0-212.v085f60a_8093b_
 handy-uri-templates-2-api:2.1.8-38.vcea_5d521d5f3
-http_request:1.667.v6b_3a_98606c9c
+http_request:1.704.v93d1488670d3
 ignore-committer-strategy:63.v7e87d06b_a_30c
 implied-labels:478.va_e7c2b_611d31
 instance-identity:203.v15e81a_1b_7a_38
