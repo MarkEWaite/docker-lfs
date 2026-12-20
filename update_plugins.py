@@ -41,6 +41,11 @@ Build docker images.   Use -h for help."""
     get_available_updates_command = docker_build.get_available_updates_command(base_jenkins_version)
     get_available_updates_command += [ '-o', 'txt' ]
     available_updates = subprocess.check_output(get_available_updates_command).decode('utf-8').split('\n')
+    # Ignore the update if it is Apache httpcomponents 5.7-214.v2c6ecd1b_09e1
+    if "apache-httpcomponents-client-5-api:5.7-214.v2c6ecd1b_09e1" in available_updates:
+        print("Ignoring apache httpcomponents 5 5.7-214.v2c6ecd1b_09e1")
+        available_updates.remove("apache-httpcomponents-client-5-api:5.7-214.v2c6ecd1b_09e1")
+        existing_plugins.remove("apache-httpcomponents-client-5-api:5.6.5-212.v736928cef226")
     available_updates.sort()
     if available_updates[0] == '':
         available_updates = available_updates[1:]
