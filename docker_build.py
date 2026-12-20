@@ -175,7 +175,10 @@ def update_plugins(base_jenkins_version):
         return
 
     update_plugins_output = subprocess.check_output(get_available_updates_command(base_jenkins_version)).strip().decode("utf-8")
-    if "has an available update" in update_plugins_output:
+    # Ignore the update message if the Apache httpcomponents 5.7-214.v2c6ecd1b_09e1 is the only update
+    update_plugins_count = sum(1 for line in update_plugins_output if "has an available update" in line)
+    ignored_plugins_count = sum(1 for line in update_plugins_output if "has an available update: 5.7-214.v2c6ecd1b_09e1" in line)
+    if "has an available update" in update_plugins_output and update_plugins_count > ignored_plugins_count:
         undo_replace_constants_in_ref()
         print("Plugin update available")
         print("Stopping because a plugin update is available: " + update_plugins_output)
