@@ -82,7 +82,7 @@ jjwt-api:0.13.0-141.vd58b_a_9592b_6c
 job-dsl:3759.v91c1108cc4dd
 joda-time-api:2.15.2-217.veb_c26565f52f
 jquery3-api:3.8.0-763.vde263c2767db_
-jsch:2.28.3-111.v10294d67b_f72
+jsch:2.28.9-115.v900409b_63eb_8
 json-api:20261213-235.v45ea_a_9ef118b_
 json-path-api:3.0.0-236.v4298487c9d01
 jsoup:1.24.1-112.va_e71e68b_60f9
