@@ -27,7 +27,7 @@ conditional-buildstep:1.5.0
 config-file-provider:1016.v45ec4d9795b_c
 configuration-as-code:2160.v83dd55ee0c65
 coverage-badges-extension:249.v7c7cb_043fd75
-coverage-model-api:0.88.0-17.v8a_fa_c27e804c
+coverage-model-api:0.88.0-19.v8438b_41b_a_6b_8
 coverage:4.3664.v9284a_2f2f93a_
 credentials-binding:728.v902a_273b_8947
 credentials:1526.v40935b_b_7199d
