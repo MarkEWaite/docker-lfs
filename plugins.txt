@@ -60,7 +60,7 @@ github-scm-filter-aged-refs:59.vc6b_39c26988c
 github:1.48.0
 gitlab-api:6.3.0-133.v302f2e9feb_85
 gitlab-branch-source:751.v1c8069c57e13
-groovy-postbuild:335.vf10eb_c1b_5e14
+groovy-postbuild:337.vf73757b_8c925
 gson-api:2.15.0-212.v085f60a_8093b_
 handy-uri-templates-2-api:2.1.8-38.vcea_5d521d5f3
 http_request:1.709.vefa_1b_db_d81a_e
