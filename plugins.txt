@@ -28,7 +28,7 @@ config-file-provider:1016.v45ec4d9795b_c
 configuration-as-code:2160.v83dd55ee0c65
 coverage-badges-extension:249.v7c7cb_043fd75
 coverage-model-api:0.88.0-19.v8438b_41b_a_6b_8
-coverage:4.3681.vb_8a_55d0376a_d
+coverage:4.3683.v26a_8fe420794
 credentials-binding:728.v902a_273b_8947
 credentials:1526.v40935b_b_7199d
 dark-theme:720.vb_5f22549e48a_
@@ -60,7 +60,7 @@ github-scm-filter-aged-refs:59.vc6b_39c26988c
 github:1.48.0
 gitlab-api:6.3.0-133.v302f2e9feb_85
 gitlab-branch-source:751.v1c8069c57e13
-groovy-postbuild:335.vf10eb_c1b_5e14
+groovy-postbuild:337.vf73757b_8c925
 gson-api:2.15.0-212.v085f60a_8093b_
 handy-uri-templates-2-api:2.1.8-38.vcea_5d521d5f3
 http_request:1.709.vefa_1b_db_d81a_e
