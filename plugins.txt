@@ -42,7 +42,7 @@ durable-task:693.v48cb_3a_dd448a_
 echarts-api:6.1.0-1396.v0cc8ccf1dfee
 eddsa-api:0.3.0.1-29.v67e9a_1c969b_b_
 elastic-axis:615.vb_f7c20ec040e
-embeddable-build-status:666.vcb_0de9eb_43d8
+embeddable-build-status:671.v129e4d294b_91
 emoji-symbols-api:17.0-91.v71fa_e2cf11d1
 envinject-api:1.241.vdd714803b_403
 envinject:2.941.v351a_20c0a_3ca_
