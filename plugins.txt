@@ -28,7 +28,7 @@ config-file-provider:1016.v45ec4d9795b_c
 configuration-as-code:2165.vcf993974c8eb_
 coverage-badges-extension:249.v7c7cb_043fd75
 coverage-model-api:0.88.0-19.v8438b_41b_a_6b_8
-coverage:4.3701.v96c5455737b_6
+coverage:4.3704.vb_2ed40a_34875
 credentials-binding:728.v902a_273b_8947
 credentials:1527.v7e6fddefd489
 dark-theme:720.vb_5f22549e48a_
