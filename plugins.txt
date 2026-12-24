@@ -33,7 +33,7 @@ credentials-binding:728.v902a_273b_8947
 credentials:1527.v7e6fddefd489
 dark-theme:720.vb_5f22549e48a_
 data-tables-api:2.3.8-1684.v7368a_707ffd9
-description-setter:264.v1957f215dcd5
+description-setter:294.v0e6490a_a_9b_3e
 display-url-api:2.226.vff1391f4a_9c4
 docker-commons:477.v289085a_b_6896
 docker-java-api:3.7.1-136.v5d70f77a_c3d6
