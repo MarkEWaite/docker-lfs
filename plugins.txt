@@ -79,7 +79,7 @@ javax-activation-api:1.2.0-8
 jaxb:2.3.9-143.v5979df3304e6
 jersey3-api:3.1.11-4.v77818819c2e1
 jjwt-api:0.13.0-141.vd58b_a_9592b_6c
-job-dsl:3759.v91c1108cc4dd
+job-dsl:3761.va_3c6516b_0739
 joda-time-api:2.15.2-217.veb_c26565f52f
 jquery3-api:3.8.0-763.vde263c2767db_
 jsch:2.28.9-115.v900409b_63eb_8
