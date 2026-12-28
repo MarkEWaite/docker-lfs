@@ -73,6 +73,15 @@ tool:
               command: "true"
               label: "git-2.56 && linux"
               toolHome: "/usr/bin/git"
+    - home: "git"
+      name: "git-2.98.0"
+      properties:
+      - installSource:
+          installers:
+          - command:
+              command: "true"
+              label: "git-2.98 && linux"
+              toolHome: "/usr/bin/git"
     - name: "jgit"
     - name: "jgitapache"
   jdk:
