@@ -1,6 +1,6 @@
 PrioritySorter:965.ve5ee01b_a_a_2b_7
 adoptopenjdk:167.vf71ff2140e23
-analysis-model-api:14.22.0-1066.vb_4c7092d0579
+analysis-model-api:14.23.0-1073.v0491a_fee6f27
 ant:536.vd42b_474b_74b_f
 antisamy-markup-formatter:173.v680e3a_b_69ff3
 apache-httpcomponents-client-4-api:4.5.14-269.vfa_2321039a_83
@@ -27,7 +27,7 @@ conditional-buildstep:1.5.0
 config-file-provider:1016.v45ec4d9795b_c
 configuration-as-code:2166.v72b_0b_61a_8482
 coverage-badges-extension:249.v7c7cb_043fd75
-coverage-model-api:0.91.0-23.v1534b_c6c3fa_b_
+coverage-model-api:0.92.0-26.v0592022f878c
 coverage:4.3708.vd0e5350ca_4b_8
 credentials-binding:728.v902a_273b_8947
 credentials:1527.v7e6fddefd489
@@ -141,7 +141,7 @@ ssh-slaves:3.1097.v868116049892
 sshd:3.384.vc89b_5e138cf9
 structs:362.va_b_695ef4fdf9
 swarm:1258.vda_14ddda_0613
-testng-plugin:991.v2f4974dc2727
+testng-plugin:993.v6c9c7e04c4db_
 text-finder:1.34
 theme-manager:371.v8495c7d6a_944
 throttle-concurrents:635.va_a_9b_3ea_69412
