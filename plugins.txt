@@ -30,7 +30,7 @@ coverage-badges-extension:249.v7c7cb_043fd75
 coverage-model-api:0.92.0-26.v0592022f878c
 coverage:4.3708.vd0e5350ca_4b_8
 credentials-binding:728.v902a_273b_8947
-credentials:1527.v7e6fddefd489
+credentials:1529.v0a_e9c32e06fe
 dark-theme:722.v9246cf8e6c3b_
 data-tables-api:2.3.8-1684.v7368a_707ffd9
 description-setter:295.v2078e8b_b_9fde
@@ -39,7 +39,7 @@ docker-commons:477.v289085a_b_6896
 docker-java-api:3.7.1-136.v5d70f77a_c3d6
 docker-plugin:1346.v641c1c0c8f31
 durable-task:693.v48cb_3a_dd448a_
-echarts-api:6.1.0-1400.va_e72464c2d40
+echarts-api:6.1.0-1406.v40228d4a_1248
 eddsa-api:0.3.0.1-29.v67e9a_1c969b_b_
 elastic-axis:615.vb_f7c20ec040e
 embeddable-build-status:674.v0a_e3a_5f41757
@@ -49,7 +49,7 @@ envinject:2.941.v351a_20c0a_3ca_
 font-awesome-api:7.3.1-1013.v0835a_879ec6d
 forensics-api:4.2022.v6f0e417fe193
 git-client:6.7.3
-git-forensics:4.2649.v972d8457d4a_e
+git-forensics:4.2663.v0b_866cb_91d70
 git-parameter:462.463.v496a_59f698e5
 git-version-monitor:85.va_a_f701790664
 git:5.11.1
@@ -59,7 +59,7 @@ github-branch-source:1989.v8b_98b_d4859b_7
 github-scm-filter-aged-refs:59.vc6b_39c26988c
 github:1.48.0
 gitlab-api:6.3.0-133.v302f2e9feb_85
-gitlab-branch-source:760.vf93fce1021f4
+gitlab-branch-source:762.v04d4f33b_b_e69
 groovy-postbuild:337.vf73757b_8c925
 gson-api:2.15.0-212.v085f60a_8093b_
 handy-uri-templates-2-api:2.1.8-38.vcea_5d521d5f3
@@ -151,7 +151,7 @@ trilead-api:2.284.v1974ea_324382
 variant:88.ve669a_7ecb_e39
 versioncolumn:425.v523d71e209ff
 view-job-filters:408.vb_ca_5e798e5b_5
-warnings-ng:13.10580.vd557e17a_0493
+warnings-ng:13.10604.vb_4e9a_90a_defe
 woodstox-core-api:7.3.0-16.v017f30ed004c
 workflow-aggregator:608.v67378e9d3db_1
 workflow-api:1429.v7a_1b_efb_a_f7c5
