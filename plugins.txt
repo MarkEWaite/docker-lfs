@@ -59,7 +59,7 @@ github-branch-source:1989.v8b_98b_d4859b_7
 github-scm-filter-aged-refs:59.vc6b_39c26988c
 github:1.48.0
 gitlab-api:6.3.0-133.v302f2e9feb_85
-gitlab-branch-source:760.vf93fce1021f4
+gitlab-branch-source:762.v04d4f33b_b_e69
 groovy-postbuild:337.vf73757b_8c925
 gson-api:2.15.0-212.v085f60a_8093b_
 handy-uri-templates-2-api:2.1.8-38.vcea_5d521d5f3
