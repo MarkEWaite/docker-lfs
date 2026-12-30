@@ -127,7 +127,7 @@ plot:698.v42408994b_b_b_a_
 plugin-util-api:7.1467.vf007d014d2d2
 pollscm:incrementals;org.jenkins-ci.plugins;1.10-rc133.16b_fe19a_340a_
 preSCMbuildstep:115.vf9808414429d
-prism-api:1.30.0-881.v4b_4e37b_95122
+prism-api:1.30.0-891.vf3c5ddb_d48f5
 promoted-builds:1029.v979cc7835e39
 resource-disposer:0.25
 run-condition:310.vfdc67f893ec3
