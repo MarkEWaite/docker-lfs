@@ -52,7 +52,7 @@ git-client:6.7.3
 git-forensics:4.2663.v0b_866cb_91d70
 git-parameter:462.463.v496a_59f698e5
 git-version-monitor:85.va_a_f701790664
-git:5.11.1
+git:incrementals;org.jenkins-ci.plugins;5.11.2-rc5617.3c0e7ff8a_c4d
 gitea:293.vf54f803cf161
 github-api:1.330-492.v3941a_032db_2a_
 github-branch-source:1989.v8b_98b_d4859b_7
