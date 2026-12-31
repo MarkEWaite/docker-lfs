@@ -52,7 +52,7 @@ git-client:6.7.3
 git-forensics:4.2663.v0b_866cb_91d70
 git-parameter:462.463.v496a_59f698e5
 git-version-monitor:85.va_a_f701790664
-git:incrementals;org.jenkins-ci.plugins;5.11.2-rc5621.05537a_a_7cb_fb_
+git:5.12.0
 gitea:293.vf54f803cf161
 github-api:1.330-492.v3941a_032db_2a_
 github-branch-source:1989.v8b_98b_d4859b_7
@@ -151,7 +151,7 @@ trilead-api:2.284.v1974ea_324382
 variant:88.ve669a_7ecb_e39
 versioncolumn:425.v523d71e209ff
 view-job-filters:408.vb_ca_5e798e5b_5
-warnings-ng:13.10629.va_5e1cb_326922
+warnings-ng:13.10641.vc0c4c73a_2b_a_2
 woodstox-core-api:7.3.0-16.v017f30ed004c
 workflow-aggregator:608.v67378e9d3db_1
 workflow-api:1429.v7a_1b_efb_a_f7c5
