@@ -124,7 +124,7 @@ pipeline-utility-steps:3.816.va_79220a_c9111
 plain-credentials:199.v9f8e1f741799
 platformlabeler:3528.v40cf7b_2079a_1
 plot:698.v42408994b_b_b_a_
-plugin-util-api:7.1467.vf007d014d2d2
+plugin-util-api:7.1472.v8a_c550f659dc
 pollscm:incrementals;org.jenkins-ci.plugins;1.10-rc133.16b_fe19a_340a_
 preSCMbuildstep:115.vf9808414429d
 prism-api:1.30.0-891.vf3c5ddb_d48f5
