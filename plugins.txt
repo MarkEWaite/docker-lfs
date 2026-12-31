@@ -39,7 +39,7 @@ docker-commons:477.v289085a_b_6896
 docker-java-api:3.7.1-136.v5d70f77a_c3d6
 docker-plugin:1346.v641c1c0c8f31
 durable-task:693.v48cb_3a_dd448a_
-echarts-api:6.1.0-1406.v40228d4a_1248
+echarts-api:6.1.0-1479.v62028b_9b_753a_
 eddsa-api:0.3.0.1-29.v67e9a_1c969b_b_
 elastic-axis:615.vb_f7c20ec040e
 embeddable-build-status:674.v0a_e3a_5f41757
